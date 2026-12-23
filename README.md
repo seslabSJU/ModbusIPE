@@ -1,5 +1,7 @@
 # ModbusIPE
 
+[![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](LICENSE)
+
 ## Project setup
 ```
 1 . Check Exr driver installation
@@ -20,3 +22,7 @@ Fill this area to your environment
 Update Bulb on/off function
 Create AE and CNT resource automation
 ```
+
+## License
+
+ModbusIPE is distributed under the [BSD 3-Clause License](LICENSE).
